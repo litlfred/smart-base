@@ -6,6 +6,8 @@ description: >
   depends on smart-ra: write the handbook's workplan first (what goes in its
   repo, what goes in smart-ra, which BPMN, roles and DMN to model), then
   scaffold and seed it. Read before starting work on any dth-* handbook repo.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
 # dth-l1-to-l2-ingest
