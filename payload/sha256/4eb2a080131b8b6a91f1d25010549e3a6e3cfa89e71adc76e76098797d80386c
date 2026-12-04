@@ -8,6 +8,8 @@ description: >
   step, and before assuming the Publisher produced something it did not.
 graph-typologies:
   - qa-report
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
 # dak-postprocessing
