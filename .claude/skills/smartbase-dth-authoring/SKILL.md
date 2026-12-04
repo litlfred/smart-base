@@ -7,6 +7,8 @@ description: >
   DAK kinds every DTH is written in, and how a term is deprecated. Read before
   starting a new DTH, before moving one to its next stage, and before setting
   up its feedback or public-comment sheet.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 <!-- installed by cat-harness-tools/scripts/install-skills.ts; edit the source, not this copy -->
 <!-- source: L2/skills/smart-l2/dth-authoring.md -->
