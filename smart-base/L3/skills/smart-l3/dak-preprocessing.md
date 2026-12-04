@@ -7,6 +7,8 @@ description: >
   Also which files in a DAK repository are authored and which are generated,
   and the SEMVER rule for DAK and IG versions. Read before changing,
   assuming or moving a pre-processing step.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
 # dak-preprocessing
