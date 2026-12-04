@@ -11,6 +11,8 @@ description: >
   reviewing role, and what the reviewer judges. Read before authoring or
   reviewing any L2 component, and when an L2 track asks what its reviewer
   needs to see.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 <!-- installed by cat-harness-tools/scripts/install-skills.ts; edit the source, not this copy -->
 <!-- source: L2/skills/smart-l2/l2-component-edit-review.md -->

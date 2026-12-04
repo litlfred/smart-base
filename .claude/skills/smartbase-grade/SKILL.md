@@ -5,6 +5,8 @@ description: >
   evidence, and the Evidence-to-Decision judgement a recommendation rests on.
   Read when a folio's `Task_AppraiseGrade` runs under GRADE, before recording a
   certainty, an EtD judgement or a recommendation's direction and strength.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 ---
 <!-- installed by cat-harness-tools/scripts/install-skills.ts; edit the source, not this copy -->
 <!-- source: L1/skills/smart-l1/grade.md -->

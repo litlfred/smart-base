@@ -8,6 +8,8 @@ description: >
   step, and before assuming the Publisher produced something it did not.
 graph-typologies:
   - qa-report
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 <!-- installed by cat-harness-tools/scripts/install-skills.ts; edit the source, not this copy -->
 <!-- source: L3/skills/smart-l3/dak-postprocessing.md -->

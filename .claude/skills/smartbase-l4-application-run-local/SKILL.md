@@ -5,6 +5,8 @@ description: >
   against a clean IG build, so a person can try or demonstrate it before
   anything is hosted. Read before starting a local copy of an L4 app for a
   review, a demo or a country adaptation check.
+input: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
+output: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 ---
 <!-- installed by cat-harness-tools/scripts/install-skills.ts; edit the source, not this copy -->
 <!-- source: L4/skills/smart-l4/l4-application-run-local.md -->
