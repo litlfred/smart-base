@@ -72,14 +72,15 @@ rendering stops and what was refused.
 
 <!-- skills:index:begin -->
 
-_36 skills in 5 directories, generated from each skill's front matter. `bun run cat readme:sync` rewrites this list and `readme:sync:check` fails when it is stale. Skills this repository inherits are listed by the repositories that publish them._
+_37 skills in 5 directories, generated from each skill's front matter. `bun run cat readme:sync` rewrites this list and `readme:sync:check` fails when it is stale. Skills this repository inherits are listed by the repositories that publish them._
 
-**`skills/content/authoring-who-smart-guidelines/`** (7)
+**`skills/content/authoring-who-smart-guidelines/`** (8)
 
 | Skill | What it is for |
 |---|---|
 | [`guideline-gap-report`](skills/content/authoring-who-smart-guidelines/guideline-gap-report.md) | The QA report smart-guideline-end-to-end writes after every stage: where a guideline's chain from L1 recommendation to L2 asset to L3 resource is broken, which source figures and tables are not yet… |
 | [`guideline-use-case`](skills/content/authoring-who-smart-guidelines/guideline-use-case.md) | Stage 0 of smart-guideline-end-to-end: turn a request for a SMART Guideline into a use case — population, setting, jurisdiction and interventions in scope, new or an adaptation — in the requester's… |
+| [`misstatement-audit-smart-base`](skills/content/authoring-who-smart-guidelines/misstatement-audit-smart-base.md) | The WHO SMART Guidelines overlay of core's `misstatement-audit`: which authority answers each kind of assertion in a guideline, a DAK or an IG page (a recommendation and its strength, a code and its… |
 | [`smart-base-tools`](skills/content/authoring-who-smart-guidelines/smart-base-tools.md) | smart-base Toolchain |
 | [`smart-guideline-create`](skills/content/authoring-who-smart-guidelines/smart-guideline-create.md) | Somebody asked for a new WHO SMART Guideline (an IG built on smart-base, or a DAK that will feed one). |
 | [`smart-guideline-end-to-end`](skills/content/authoring-who-smart-guidelines/smart-guideline-end-to-end.md) | The whole road from a use case to a running application on WHO SMART Guidelines, for a new guideline or a jurisdiction's adaptation, as an orchestrator of ten named stage skills, each with its own… |
