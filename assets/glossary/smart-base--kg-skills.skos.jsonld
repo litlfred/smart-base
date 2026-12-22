@@ -540,6 +540,28 @@
       "skos:note": "candidate"
     },
     {
+      "@id": "https://litlfred.github.io/smart-base/v0/ns/glossary/kg-skills/misstatement-audit-smart-base",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://litlfred.github.io/smart-base/v0/ns/glossary/kg-skills"
+      },
+      "skos:prefLabel": [
+        {
+          "@value": "misstatement-audit-smart-base",
+          "@language": "en"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@value": "The WHO SMART Guidelines overlay of core's `misstatement-audit`: which authority answers each kind of assertion in a guideline, a DAK or an IG page (a recommendation and its strength, a code and its display, a dose or schedule, a FHIR artefact named in prose, a publication and its edition), how to query it, and the loose wording these documents fall into. Use with `misstatement-audit` when auditing smart-base or any IG built on it for QA criterion `misstatement`.",
+          "@language": "en"
+        }
+      ],
+      "skos:notation": "misstatement-audit-smart-base",
+      "dcterms:source": "smart-base/skills/content/authoring-who-smart-guidelines/misstatement-audit-smart-base.md",
+      "skos:note": "candidate"
+    },
+    {
       "@id": "https://litlfred.github.io/smart-base/v0/ns/glossary/kg-skills/recommendation-candidates",
       "@type": "skos:Concept",
       "skos:inScheme": {
