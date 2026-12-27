@@ -336,6 +336,31 @@ An adaptation is this process with stages 3 and 5 returning `adapt`
 decisions, so stages 4 and 6 show diffs. A new guideline is the case where
 those stages return only `reuse`, `extend` or nothing.
 
+## Memory for guidelines and adaptations
+
+Memory entries are tagged to the process they serve (cat-harness skill
+`agent-memory`, section "Scoped by process"). On entering a stage, read the
+live entries tagged to `Process_SgEndToEnd` and to that stage's task
+(`Task_IdentifyL1`, `Task_IngestKg`, `Task_DepsL2`, `Task_L2`, `Task_DepsL3`,
+`Task_L3`, `Task_WireframeApp`, `Task_BuildApp`), and to the component process
+the stage runs (`Process_L2Dak`, `Process_Terminology`, `Process_DakL3Ig`,
+`Process_Translation`). Pass them to any agent you hand the stage to.
+
+What belongs there:
+
+- **For every guideline**: a WHO component or toolchain step that needs a
+  workaround; a check that fails for a reason outside the content; a source
+  whose recommendations extract badly.
+- **For an adaptation**: what goes wrong adapting to a jurisdiction, such as a
+  terminology server that lacks a code system, or a national profile that
+  conflicts with a WHO one. Tag the entry to the stage, and in `references` to
+  the jurisdiction's DAK or IG node, so the next adaptation for that
+  jurisdiction finds it and other jurisdictions are not misled by it.
+
+The `adapt`, `reuse` and `extend` decisions themselves are not memory. They
+are recorded in the dependency rows and the KG `wasDerivedFrom` edges, where
+the diff review reads them.
+
 ## What it reuses
 
 | need | reused from |
